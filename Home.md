@@ -13,13 +13,13 @@ The course is divided on **three days**:
 
     * Time:     9h00-18h00
 
-* [Day2](https://github.com/PhD-Toolbox-course/2018_PhD_Toolbox_course/wiki/Day2) - Tue the 28th of January 2018
+* [Day2](https://github.com/PhD-Toolbox-course/2018_PhD_Toolbox_course/wiki/Day2) - Tue the 30th of January 2018
 
     * Location: Aula 4, V. Accademia Albertina 13 [map](https://goo.gl/maps/wXxxaZ3v1BH2)
 
     * Time:     9h00-18h00
 
-* [Day3](https://github.com/PhD-Toolbox-course/2018_PhD_Toolbox_course/wiki/Day3) - Wen the 29th of January 2018
+* [Day3](https://github.com/PhD-Toolbox-course/2018_PhD_Toolbox_course/wiki/Day3) - Wen the 31st of January 2018
 
     * Location: Aula 4, V. Accademia Albertina 13 [map](https://goo.gl/maps/wXxxaZ3v1BH2)
 
