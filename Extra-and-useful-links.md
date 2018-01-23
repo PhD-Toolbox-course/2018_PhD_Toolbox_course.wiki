@@ -32,6 +32,8 @@
 ## Miscellaneous
 * [Reproducible research](https://www.coursera.org/learn/reproducible-research) - Coursera course
 * [Swirl](http://swirlstats.com/) - Learn R in R
+* [Exercism](http://exercism.io/) - Level up your programming skills
+* [Codewars](https://www.codewars.com/) - Improve your skills by training with others on real code challenges
 
 ***
 ## Cheatsheets
