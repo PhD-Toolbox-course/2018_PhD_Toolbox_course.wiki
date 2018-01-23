@@ -12,3 +12,10 @@
     * Set universal plot settings.
     * Modify the aesthetics of an existing ggplot plot (including axis labels and color).
     * Build complex and customized plots from data in a dataframe.
+
+* ### Reproducible Research with R 
+    * How to set an Rmarkdown document
+    * Understand Rmarkdown elements
+    * Work with chunk, in-line code and plain text
+    * Set chunk parameters
+    * Output formats
