@@ -1,6 +1,8 @@
 ## Repositories:
 * [Teaching material](https://github.com/lgatto/TeachingMaterial) - from Laurent Gatto
 * [Reproducible Research](https://github.com/KirstieJane/ReproducibleResearch)
+* [Software carpentry](https://github.com/swcarpentry/)
+* [Data carpentry](https://github.com/datacarpentry)
 
 
 ***
