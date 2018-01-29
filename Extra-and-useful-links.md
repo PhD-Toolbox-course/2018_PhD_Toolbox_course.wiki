@@ -39,7 +39,7 @@
 
 ***
 ## Cheatsheets
-* [UNIX](https://www.git-tower.com/learn/cheat-sheets/cli/command-line-cheat-sheet.zip)
+* [UNIX](https://www.git-tower.com/learn/cheat-sheets/cli)
 * [dplyr](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
 * [ggplot2](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
 * [Rmarkdown](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
