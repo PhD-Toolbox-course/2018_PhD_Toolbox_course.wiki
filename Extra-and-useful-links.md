@@ -36,6 +36,7 @@
 * [Swirl](http://swirlstats.com/) - Learn R in R
 * [Exercism](http://exercism.io/) - Level up your programming skills
 * [Codewars](https://www.codewars.com/) - Improve your skills by training with others on real code challenges
+* [Bad publishing and bullied into bad science](https://lgatto.github.io/beyond-bad-publishing/)
 
 ***
 ## Cheatsheets
